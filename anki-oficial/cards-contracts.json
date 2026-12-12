@@ -1,12 +1,12 @@
 {
   "schema": "studynomentor-anki-cards-contracts-v1",
-  "upstream_commit": "29bb700b951e3f0c0cb69b77c0180fc1fe33e6ba",
+  "upstream_commit": "3bd448040c3dd432134fa2e0284dd9a703b0b726",
   "total_runtime_files": 571,
   "integration": {
-    "status": "OFFICIAL_RUNTIME_DELEGATION_COMPLETE",
+    "status": "UPSTREAM_REVIEW_REQUIRED",
     "integrated_runtime_files": 571,
-    "coverage_percent": 100,
-    "runtime": "anki==26.09.3",
+    "coverage_percent": 0,
+    "runtime": "anki==26.11",
     "rule": "Cada categoria CARDS_RUNTIME delega o comportamento acadêmico ao backend oficial; a UI Study apenas projeta estado e comandos."
   },
   "categories": {

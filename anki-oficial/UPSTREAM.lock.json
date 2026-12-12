@@ -1,25 +1,25 @@
 {
   "schema": "studynomentor-anki-upstream-lock-v1",
   "repository": "ankitects/anki",
-  "release": "26.09.3",
-  "release_commit": "29bb700b951e3f0c0cb69b77c0180fc1fe33e6ba",
-  "main_radar_commit": "7a4db0038e4d5570cc3a297a2b47f8fefbfc309c",
-  "total_files": 2107,
+  "release": "26.11",
+  "release_commit": "3bd448040c3dd432134fa2e0284dd9a703b0b726",
+  "main_radar_commit": "2f4046bf069d729c3ca9607769e57045b29647f1",
+  "total_files": 2131,
   "cards_runtime_files": 571,
-  "outside_cards_runtime_files": 1536,
+  "outside_cards_runtime_files": 1541,
   "inventory_chunk_size": 250,
   "repository_area_counts": {
-    "other": 51,
-    "github_ci": 14,
-    "build_tools": 90,
+    "other": 53,
+    "github_ci": 19,
+    "build_tools": 91,
     "docs": 432,
     "localization": 56,
     "proto": 28,
-    "pylib": 96,
+    "pylib": 97,
     "python": 2,
-    "qt": 292,
+    "qt": 304,
     "rslib": 484,
-    "ts": 562
+    "ts": 565
   },
   "cards_category_counts": {
     "card_rendering": 20,
@@ -38,11 +38,31 @@
     "cloze": 1
   },
   "rule": "Nenhum item CARDS_RUNTIME pode ser marcado como 100% por existência de função. Exige oráculo/teste diferencial contra o upstream oficial.",
-  "unclassified_files": 0,
+  "unclassified_files": 19,
   "auto_update": {
-    "safe_to_merge": true,
-    "blockers": [],
-    "generated_at": null
+    "safe_to_merge": false,
+    "blockers": [
+      "Classificar arquivo upstream novo/renomeado: .tool-versions",
+      "Classificar arquivo upstream novo/renomeado: conftest.py",
+      "Classificar arquivo upstream novo/renomeado: pylib/tests/test_lang.py",
+      "Classificar arquivo upstream novo/renomeado: qt/audio/README.md",
+      "Classificar arquivo upstream novo/renomeado: qt/audio/macos/build-deps.sh",
+      "Classificar arquivo upstream novo/renomeado: qt/audio/macos/bundle.sh",
+      "Classificar arquivo upstream novo/renomeado: qt/audio/macos/check-binaries.sh",
+      "Classificar arquivo upstream novo/renomeado: qt/audio/macos/common.sh",
+      "Classificar arquivo upstream novo/renomeado: qt/audio/macos/patches/mpv/0001-revert-ao_coreaudio-channel-map.patch",
+      "Classificar arquivo upstream novo/renomeado: qt/audio/macos/smoke-test.sh",
+      "Classificar arquivo upstream novo/renomeado: qt/audio/macos/test-in-vm.sh",
+      "Classificar arquivo upstream novo/renomeado: qt/audio/macos/versions.env",
+      "Classificar arquivo upstream novo/renomeado: qt/tests/conftest.py",
+      "Classificar arquivo upstream novo/renomeado: qt/tests/test_startup.py",
+      "Classificar arquivo upstream novo/renomeado: qt/tests/test_utils.py",
+      "Classificar arquivo upstream novo/renomeado: qt/tests/test_webview.py",
+      "Classificar arquivo upstream novo/renomeado: ts/tests/e2e/io-toolbar-overflow.spec.ts",
+      "Classificar arquivo upstream novo/renomeado: ts/tests/e2e/paste-drop.spec.ts",
+      "Classificar arquivo upstream novo/renomeado: ts/tests/e2e/simulator.test.ts"
+    ],
+    "generated_at": "2026-12-12T02:30:22.531Z"
   },
   "auto_update_policy": {
     "stable_release_quarantine_hours": 48

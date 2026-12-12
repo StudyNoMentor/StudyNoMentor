@@ -1,5 +1,5 @@
 {
-  "upstream_commit": "29bb700b951e3f0c0cb69b77c0180fc1fe33e6ba",
+  "upstream_commit": "3bd448040c3dd432134fa2e0284dd9a703b0b726",
   "range": [
     1001,
     1250
@@ -7,87 +7,267 @@
   "files": [
     {
       "index": 1001,
-      "path": "qt/tests/test_preferences.py",
-      "blob_sha": "96f864f299445d65f6af63b5d39851664fece3df",
-      "size": 4486,
+      "path": "qt/mac/build.sh",
+      "blob_sha": "8fb06a6e7f331d19c8ec891b3af93d919bf4a1a8",
+      "size": 575,
       "repository_area": "qt",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1002,
-      "path": "qt/tests/test_sound.py",
-      "blob_sha": "8b2679ffbdb6edc6fb734f58a95967d8ff3e150e",
-      "size": 3917,
+      "path": "qt/mac/helper_build.py",
+      "blob_sha": "eb21732262357de3c3b61c93e1557337e4b557a8",
+      "size": 1532,
       "repository_area": "qt",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1003,
-      "path": "qt/tests/test_toolbar.py",
-      "blob_sha": "6b5696ab0485b6b288f9849b17ade8be6a3e424d",
-      "size": 1466,
+      "path": "qt/mac/pyproject.toml",
+      "blob_sha": "be1feacf8900f9c12f403e397b7d80e1ae98ad92",
+      "size": 414,
       "repository_area": "qt",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1004,
-      "path": "qt/tools/build_installer.py",
-      "blob_sha": "f411d85dae70dfdfaca2f78d5d4618311e361418",
-      "size": 13442,
+      "path": "qt/mac/record.swift",
+      "blob_sha": "21dfd1cfc84b5837262a2a485212c3cbd4f62dd6",
+      "size": 3262,
       "repository_area": "qt",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1005,
-      "path": "qt/tools/build_qrc.py",
-      "blob_sha": "6ac3dc19bdd7972398af99d9b7f93342948421f9",
-      "size": 641,
+      "path": "qt/mac/theme.swift",
+      "blob_sha": "030cad3f7f71d06de1f87b6f912c3fe5fa49577f",
+      "size": 602,
       "repository_area": "qt",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1006,
-      "path": "qt/tools/build_ui.py",
-      "blob_sha": "b87031213209e958eea271eed3dead62846970d6",
-      "size": 2166,
+      "path": "qt/pyproject.toml",
+      "blob_sha": "b6ce2ddf2c3db61cbcfd50541de9328ee3331614",
+      "size": 2009,
       "repository_area": "qt",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1007,
-      "path": "qt/tools/color_svg.py",
-      "blob_sha": "b9b0520b42f5d9e68c5900abf280887217319b00",
-      "size": 1379,
+      "path": "qt/runanki.py",
+      "blob_sha": "b4df552c6f58d36f45657028aa006146e621838b",
+      "size": 419,
       "repository_area": "qt",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1008,
-      "path": "qt/tools/extract_sass_vars.py",
-      "blob_sha": "c8da77ce1f11a4fcc5fdc9c06a7f8207e4cc0f4e",
-      "size": 2625,
+      "path": "qt/tests/__init__.py",
+      "blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
       "repository_area": "qt",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1009,
-      "path": "qt/tools/genhooks_gui.py",
-      "blob_sha": "19d960e3c120d60725fa9c756297a6fe7fc55a1e",
-      "size": 50461,
+      "path": "qt/tests/conftest.py",
+      "blob_sha": "9934860932c16456cf362ff7b0bbfd73f5077c0f",
+      "size": 351,
+      "repository_area": "qt",
+      "cards_scope": "UNCLASSIFIED",
+      "cards_category": null
+    },
+    {
+      "index": 1010,
+      "path": "qt/tests/launch_anki_for_e2e.py",
+      "blob_sha": "a53f16597bb120c50659ae3c3444838d0ef17f92",
+      "size": 4309,
       "repository_area": "qt",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1010,
+      "index": 1011,
+      "path": "qt/tests/qwebengine_csp_smoke.py",
+      "blob_sha": "540b1df032cca56969dd448581d4bd2f04f1347d",
+      "size": 29199,
+      "repository_area": "qt",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1012,
+      "path": "qt/tests/support/dummy_package-0.1.0-py3-none-any.whl",
+      "blob_sha": "2e9c115f92920ca7f9100d18d950f95b99838f69",
+      "size": 1986,
+      "repository_area": "qt",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1013,
+      "path": "qt/tests/test_addons.py",
+      "blob_sha": "762127f058c84209a5b9e4af8178a0deb9928f80",
+      "size": 6203,
+      "repository_area": "qt",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1014,
+      "path": "qt/tests/test_filtered_deck.py",
+      "blob_sha": "da77e55d08b014d7ca0aaa1c50ed386574d149a2",
+      "size": 5885,
+      "repository_area": "qt",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1015,
+      "path": "qt/tests/test_i18n.py",
+      "blob_sha": "10845d9f85cd821c1412b151a3510b79827391c7",
+      "size": 1062,
+      "repository_area": "qt",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1016,
+      "path": "qt/tests/test_installer.py",
+      "blob_sha": "a7967e03c6ca46c09af862bf79326b88553307ce",
+      "size": 14423,
+      "repository_area": "qt",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1017,
+      "path": "qt/tests/test_mediasrv.py",
+      "blob_sha": "3597008e4c5da2c471c2c0e1c39d8fea61023d4c",
+      "size": 18432,
+      "repository_area": "qt",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1018,
+      "path": "qt/tests/test_preferences.py",
+      "blob_sha": "0e8cc3dc9cb6b674de7de48b6f5d8124795fe366",
+      "size": 4487,
+      "repository_area": "qt",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1019,
+      "path": "qt/tests/test_sound.py",
+      "blob_sha": "8d8ee61e8851d0ca69e0307a443da59fc8c11761",
+      "size": 3918,
+      "repository_area": "qt",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1020,
+      "path": "qt/tests/test_startup.py",
+      "blob_sha": "1e58767abfc585c309129485b5b5ae66b62e86bd",
+      "size": 2610,
+      "repository_area": "qt",
+      "cards_scope": "UNCLASSIFIED",
+      "cards_category": null
+    },
+    {
+      "index": 1021,
+      "path": "qt/tests/test_toolbar.py",
+      "blob_sha": "1fa544399a97673aa59675b9d2fa64cb7a0e0232",
+      "size": 1467,
+      "repository_area": "qt",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1022,
+      "path": "qt/tests/test_utils.py",
+      "blob_sha": "359dbfa3c09e3f4b9530533a999694ec19e48115",
+      "size": 1612,
+      "repository_area": "qt",
+      "cards_scope": "UNCLASSIFIED",
+      "cards_category": null
+    },
+    {
+      "index": 1023,
+      "path": "qt/tests/test_webview.py",
+      "blob_sha": "2a031d729d29f38c5a21621399fee87f8a45e04d",
+      "size": 1329,
+      "repository_area": "qt",
+      "cards_scope": "UNCLASSIFIED",
+      "cards_category": null
+    },
+    {
+      "index": 1024,
+      "path": "qt/tools/build_installer.py",
+      "blob_sha": "012f601f3ba928ca023f94c1040bbb448434b430",
+      "size": 13443,
+      "repository_area": "qt",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1025,
+      "path": "qt/tools/build_qrc.py",
+      "blob_sha": "e39161ffc4b27a415760294ad6e8df20554b96ee",
+      "size": 642,
+      "repository_area": "qt",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1026,
+      "path": "qt/tools/build_ui.py",
+      "blob_sha": "657ace360a70512eacc0183f0108eaccb37e3e2e",
+      "size": 1981,
+      "repository_area": "qt",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1027,
+      "path": "qt/tools/color_svg.py",
+      "blob_sha": "ebfd0e548d6a2033a33e87615f46d7f82b1b5dd9",
+      "size": 1380,
+      "repository_area": "qt",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1028,
+      "path": "qt/tools/extract_sass_vars.py",
+      "blob_sha": "38c22c75ae89b0ee58f9054e0dd055455d0f474b",
+      "size": 2627,
+      "repository_area": "qt",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1029,
+      "path": "qt/tools/genhooks_gui.py",
+      "blob_sha": "7a862ec1c45091eb735f82fa7010e4166cf70b6d",
+      "size": 50536,
+      "repository_area": "qt",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1030,
       "path": "qt/tools/runanki.system.in",
       "blob_sha": "b098984c2fe960ed31be557fcf61a32462c66e38",
       "size": 98,
@@ -96,7 +276,7 @@
       "cards_category": null
     },
     {
-      "index": 1011,
+      "index": 1031,
       "path": "release.just",
       "blob_sha": "01352f54425f12423203f053b70388b022d1aa7d",
       "size": 2420,
@@ -105,7 +285,7 @@
       "cards_category": null
     },
     {
-      "index": 1012,
+      "index": 1032,
       "path": "rslib/.gitignore",
       "blob_sha": "51613a3d089bcf64006296c9acd41adc61e0d307",
       "size": 25,
@@ -114,7 +294,7 @@
       "cards_category": null
     },
     {
-      "index": 1013,
+      "index": 1033,
       "path": "rslib/Cargo.toml",
       "blob_sha": "bd3d7eb4abec7255505b506fb64f6989f5368a83",
       "size": 2935,
@@ -123,7 +303,7 @@
       "cards_category": null
     },
     {
-      "index": 1014,
+      "index": 1034,
       "path": "rslib/README.md",
       "blob_sha": "fa77e94cd2371af4b4d9a2fad1eedb8f521e535c",
       "size": 18,
@@ -132,7 +312,7 @@
       "cards_category": null
     },
     {
-      "index": 1015,
+      "index": 1035,
       "path": "rslib/bench.sh",
       "blob_sha": "6def386cc7d1ff8f7829b7b87b8cef07b3b2d486",
       "size": 118,
@@ -141,34 +321,34 @@
       "cards_category": null
     },
     {
-      "index": 1016,
+      "index": 1036,
       "path": "rslib/benches/benchmark.rs",
-      "blob_sha": "ebb0c97543aa65ffd4a9f0cafa5100c1508df5a7",
-      "size": 480,
+      "blob_sha": "b7d26f6ca5db51a9931c6d82d94ec31173b3e27f",
+      "size": 481,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1017,
+      "index": 1037,
       "path": "rslib/benches/fsrs.rs",
-      "blob_sha": "dd8477961ef309be6445b7294c5043e22365680f",
-      "size": 3016,
+      "blob_sha": "7f9db90f601be418a69fb774f70a9d324618a790",
+      "size": 3017,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1018,
+      "index": 1038,
       "path": "rslib/build.rs",
-      "blob_sha": "061c88ca26840cf4a8918d5b9956da239cd9514f",
-      "size": 742,
+      "blob_sha": "701c4eaa4786568c179db0c4b78d51f15c8abfe3",
+      "size": 743,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1019,
+      "index": 1039,
       "path": "rslib/i18n/Cargo.toml",
       "blob_sha": "cce8bfe6f35a2c08bbcaefaac5efa330e87b6bcd",
       "size": 783,
@@ -177,88 +357,88 @@
       "cards_category": null
     },
     {
-      "index": 1020,
+      "index": 1040,
       "path": "rslib/i18n/build.rs",
-      "blob_sha": "b52675ab3145d6a17fed50060ca612bb117282b2",
-      "size": 1182,
+      "blob_sha": "a58c443c5a776ac1d6aa30d884fbb7a8cc6e7893",
+      "size": 1183,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1021,
+      "index": 1041,
       "path": "rslib/i18n/check.rs",
-      "blob_sha": "6f6af0e81501df027a3bfa8ca577c94d5d49b47e",
-      "size": 1126,
+      "blob_sha": "2c7bdbf23a39223447b486391c6464535054538a",
+      "size": 1127,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1022,
+      "index": 1042,
       "path": "rslib/i18n/extract.rs",
-      "blob_sha": "66d0bedc9c99d77b5aef660c8f4b4c4610e53d2e",
-      "size": 6587,
+      "blob_sha": "f3c335a8e636a378f2c06424ec3dc486ef6b4c2a",
+      "size": 6588,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1023,
+      "index": 1043,
       "path": "rslib/i18n/gather.rs",
-      "blob_sha": "d1aa6af499c05b2ea836bf886584edf50f414aed",
-      "size": 3360,
+      "blob_sha": "b875651940334f97a52a37af6882dd0b8147cd08",
+      "size": 3361,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1024,
+      "index": 1044,
       "path": "rslib/i18n/python.rs",
-      "blob_sha": "a564de48d95e3a97449850680d570a581065e4ee",
-      "size": 3088,
+      "blob_sha": "760d7a8857e8bb0077a71797b656808bb5e4d02b",
+      "size": 3090,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1025,
+      "index": 1045,
       "path": "rslib/i18n/src/generated.rs",
-      "blob_sha": "7463a594e0f43ded1411cfe36e9eb73a09a02ec8",
-      "size": 432,
+      "blob_sha": "7cc1c432388aa3875f8bcc1d5b3d5018dfca9d07",
+      "size": 433,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1026,
+      "index": 1046,
       "path": "rslib/i18n/src/lib.rs",
-      "blob_sha": "58be6bf5fa71b5e45897d3884d0f6144abb687ca",
-      "size": 16086,
+      "blob_sha": "be1d5c720f2cd0ee2e1cb30e2fcd5cd52fc5ed93",
+      "size": 16087,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1027,
+      "index": 1047,
       "path": "rslib/i18n/typescript.rs",
-      "blob_sha": "dc6e4ebdb3a0481bdeee822178dd2272ee346776",
-      "size": 3455,
+      "blob_sha": "54c0fd8df6272f47658bc839a981f3221bd6c960",
+      "size": 3457,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1028,
+      "index": 1048,
       "path": "rslib/i18n/write_strings.rs",
-      "blob_sha": "007bd5afa8097e3d7e23dcb99a7316921e4442be",
-      "size": 6511,
+      "blob_sha": "44a7acb2cc810c0aeec5378378ea24486e3b9468",
+      "size": 6512,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1029,
+      "index": 1049,
       "path": "rslib/io/Cargo.toml",
       "blob_sha": "78605efb4061ffcc55faf96765a2d2c869ae2d0e",
       "size": 337,
@@ -267,25 +447,25 @@
       "cards_category": null
     },
     {
-      "index": 1030,
+      "index": 1050,
       "path": "rslib/io/src/error.rs",
-      "blob_sha": "c33ad5c83c27e43266572b61edae301068ad7cbe",
-      "size": 2714,
+      "blob_sha": "7d730db2e313aec96c47bf52f455d45e8d453ee2",
+      "size": 2715,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1031,
+      "index": 1051,
       "path": "rslib/io/src/lib.rs",
-      "blob_sha": "16b951e31b42fbe67540f8a29ec8911fd3a632fb",
-      "size": 13774,
+      "blob_sha": "bddaf96081ecf1b9312a558cf78b9a42b2356a08",
+      "size": 13775,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1032,
+      "index": 1052,
       "path": "rslib/linkchecker/Cargo.toml",
       "blob_sha": "70ff2204329e1515da826b8d5e3fcbf122223d2d",
       "size": 503,
@@ -294,25 +474,25 @@
       "cards_category": null
     },
     {
-      "index": 1033,
+      "index": 1053,
       "path": "rslib/linkchecker/src/lib.rs",
-      "blob_sha": "cf499d04790daa1598ca6a3173283496189b48e6",
-      "size": 129,
+      "blob_sha": "ba5523921b58e1224df26ec47db513d47e1003e3",
+      "size": 130,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1034,
+      "index": 1054,
       "path": "rslib/linkchecker/tests/links.rs",
-      "blob_sha": "39201de7884a4e9099f70bef0b72992caa6e1763",
-      "size": 3975,
+      "blob_sha": "21f7af9108ef9fc2174a6ea2d96a25876143121c",
+      "size": 3976,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1035,
+      "index": 1055,
       "path": "rslib/process/Cargo.toml",
       "blob_sha": "f89b13d2febfb6ce80b7d12459d06b9a0810ac2f",
       "size": 301,
@@ -321,16 +501,16 @@
       "cards_category": null
     },
     {
-      "index": 1036,
+      "index": 1056,
       "path": "rslib/process/src/lib.rs",
-      "blob_sha": "2a82bb9cc65e97198aa61cdd8e60b29ac3a5b332",
-      "size": 4830,
+      "blob_sha": "7fc2f877b86389bf3ba99bdfdb1a8acb627976c7",
+      "size": 4831,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1037,
+      "index": 1057,
       "path": "rslib/proto/Cargo.toml",
       "blob_sha": "4fc739a75d4a680fa88dd6e0afbfecc94db2ed44",
       "size": 582,
@@ -339,61 +519,61 @@
       "cards_category": null
     },
     {
-      "index": 1038,
+      "index": 1058,
       "path": "rslib/proto/build.rs",
-      "blob_sha": "feb84d410e1c0777cce61ef99b1902985123d7e3",
-      "size": 562,
+      "blob_sha": "09fd4efa99a5f4379f3c46f96eba35b66f920b0a",
+      "size": 563,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1039,
+      "index": 1059,
       "path": "rslib/proto/python.rs",
-      "blob_sha": "593512b52f75a1f14c1f76d13a8b9df8f08039ed",
-      "size": 8215,
+      "blob_sha": "9a748a517d296fad5873fd3dd9c4e2a0a2b2b3b5",
+      "size": 8217,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1040,
+      "index": 1060,
       "path": "rslib/proto/rust.rs",
-      "blob_sha": "85834f19fee1845a5fb8d15e43499bc7f94c49b4",
-      "size": 3590,
+      "blob_sha": "36010b1d4e588d462e490c3d594f635bcdcbc71a",
+      "size": 3587,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1041,
+      "index": 1061,
       "path": "rslib/proto/src/generic_helpers.rs",
-      "blob_sha": "0784a83d9db3381ef218fc5beb618d3ee43b0f8a",
-      "size": 1169,
+      "blob_sha": "740416fcf88f3f3d32e2c3461f2b4c95ef6135e9",
+      "size": 1170,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1042,
+      "index": 1062,
       "path": "rslib/proto/src/lib.rs",
-      "blob_sha": "2a1ab2800858032adddb91774c056744e0da8622",
-      "size": 1172,
+      "blob_sha": "174d496b95828decececef45119ab4b226eed4eb",
+      "size": 1173,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1043,
+      "index": 1063,
       "path": "rslib/proto/typescript.rs",
-      "blob_sha": "e5802fdab363fc39522e20e5e09cea654a87cf39",
-      "size": 5088,
+      "blob_sha": "6bc2c4381202ca908f975c3c060a219a32b1e3b3",
+      "size": 5090,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1044,
+      "index": 1064,
       "path": "rslib/proto_gen/Cargo.toml",
       "blob_sha": "5f1ee981774f9eaf9ff0c080fe72c644741ba22e",
       "size": 488,
@@ -402,790 +582,790 @@
       "cards_category": null
     },
     {
-      "index": 1045,
-      "path": "rslib/proto_gen/src/lib.rs",
-      "blob_sha": "83bbc5f10a4155bbde0305c723ce3760ee310095",
-      "size": 9562,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1046,
-      "path": "rslib/rust_interface.rs",
-      "blob_sha": "6861df7dc40033f75f2bca0ef274b2da7ee38282",
-      "size": 9250,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1047,
-      "path": "rslib/src/adding.rs",
-      "blob_sha": "ec6513086ba2e8281b486bdde22271a4b73b1ca8",
-      "size": 9010,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1048,
-      "path": "rslib/src/ankidroid/db.rs",
-      "blob_sha": "e143550740d0962c73ba4c618689364dc31ce90b",
-      "size": 12433,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1049,
-      "path": "rslib/src/ankidroid/error.rs",
-      "blob_sha": "2e8dd162a65c264e390bc2ab45480e1f2687ee06",
-      "size": 4479,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1050,
-      "path": "rslib/src/ankidroid/mod.rs",
-      "blob_sha": "1d76ab6acddfc2dc0cbde369e47fa3d3de6bbc0d",
-      "size": 187,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1051,
-      "path": "rslib/src/ankidroid/service.rs",
-      "blob_sha": "e4414620401ef3947cde54bc43a6cb5ce3ece7f7",
-      "size": 2426,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1052,
-      "path": "rslib/src/ankihub/http_client/mod.rs",
-      "blob_sha": "00d275c90ae4abfac3dcd44f5b5f7d9b3f8160ef",
-      "size": 1874,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1053,
-      "path": "rslib/src/ankihub/login.rs",
-      "blob_sha": "972d00f09a7631c7a3bf937f5d954d1b4386bb35",
-      "size": 1640,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1054,
-      "path": "rslib/src/ankihub/mod.rs",
-      "blob_sha": "0a06c5533293dc3de5acd9c372045c89484829da",
-      "size": 166,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1055,
-      "path": "rslib/src/backend/adding.rs",
-      "blob_sha": "b041b3189e0116ec9916a163a73f4eddec88dede",
-      "size": 453,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1056,
-      "path": "rslib/src/backend/ankidroid.rs",
-      "blob_sha": "f3342331748364520f6333f782888b10a42f7957",
-      "size": 2097,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1057,
-      "path": "rslib/src/backend/ankihub.rs",
-      "blob_sha": "e48e35e59f2ac1f0b8a225e9aad0dc73304ed4f3",
-      "size": 1122,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1058,
-      "path": "rslib/src/backend/ankiweb.rs",
-      "blob_sha": "e6dcd4e5e62b7e936d06289803c7fe6dba566ccf",
-      "size": 2088,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1059,
-      "path": "rslib/src/backend/card_rendering.rs",
-      "blob_sha": "609268e50affc79dd9325a1fd33894018faec2e9",
-      "size": 1174,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1060,
-      "path": "rslib/src/backend/collection.rs",
-      "blob_sha": "5cef74381a12faf23832ddd8cb873f801d06893f",
-      "size": 3600,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1061,
-      "path": "rslib/src/backend/config.rs",
-      "blob_sha": "b6e81ce2ad7d42f5e7611f0ade172761f6e6e96a",
-      "size": 5831,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1062,
-      "path": "rslib/src/backend/dbproxy.rs",
-      "blob_sha": "ecaadbdade72ca4ad3bdb8a7ee9e171c8249c710",
-      "size": 7186,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1063,
-      "path": "rslib/src/backend/error.rs",
-      "blob_sha": "e69bb7f06ae4eebba6c3d7fd695b611c270eafcd",
-      "size": 3366,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1064,
-      "path": "rslib/src/backend/github.rs",
-      "blob_sha": "d8df6dfe8505a6b93d83cc430d001bf65ccdaca0",
-      "size": 5865,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
       "index": 1065,
-      "path": "rslib/src/backend/i18n.rs",
-      "blob_sha": "f21af7110274914ae6b4d33fb2d596dbf0059c0d",
-      "size": 945,
+      "path": "rslib/proto_gen/src/lib.rs",
+      "blob_sha": "88c4bf44edde3d735137bfb381bfb44702e2f51e",
+      "size": 9563,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1066,
-      "path": "rslib/src/backend/import_export.rs",
-      "blob_sha": "6b2a6cb2f12117cfdab3291610defe9ef6da18b4",
-      "size": 1147,
+      "path": "rslib/rust_interface.rs",
+      "blob_sha": "ae0bd57a4d9d6cd46b62cd7c6a32bbc2ab6aaf72",
+      "size": 9251,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1067,
-      "path": "rslib/src/backend/media.rs",
-      "blob_sha": "8b2f6a3949701073bd3f45a22665630a41c6a0c6",
-      "size": 1354,
+      "path": "rslib/src/adding.rs",
+      "blob_sha": "fc446b065fddc268bdc54266a956023551314193",
+      "size": 9011,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1068,
-      "path": "rslib/src/backend/mod.rs",
-      "blob_sha": "b7f75c7d61e795da732dc32fa3e3b8b79955c18c",
-      "size": 5580,
+      "path": "rslib/src/ankidroid/db.rs",
+      "blob_sha": "cb6f2cd120e62f8ed0320a36a3a36d371f0e9179",
+      "size": 12434,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1069,
-      "path": "rslib/src/backend/ops.rs",
-      "blob_sha": "510e4fc8fac13e85b788643f1742fe87219edec3",
-      "size": 2468,
+      "path": "rslib/src/ankidroid/error.rs",
+      "blob_sha": "6b455a6f6b4045429d207172e269ab794a25cbb8",
+      "size": 4480,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1070,
-      "path": "rslib/src/backend/sync.rs",
-      "blob_sha": "8e30defee1aee292bf4b4fddc1190f66660cf1a4",
-      "size": 16566,
+      "path": "rslib/src/ankidroid/mod.rs",
+      "blob_sha": "be6ad0f267febb019bd3d5dfcebaa33529fa858c",
+      "size": 188,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1071,
-      "path": "rslib/src/browser_table.rs",
-      "blob_sha": "c3aff06a3757e55af3bda739c3dc5c8deaf88383",
-      "size": 22866,
+      "path": "rslib/src/ankidroid/service.rs",
+      "blob_sha": "18dc00790d343951ba723f11c54afc790a302863",
+      "size": 2420,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1072,
-      "path": "rslib/src/card/mod.rs",
-      "blob_sha": "8e1336ac72812f96908106bb92d0eb7834b1dab8",
-      "size": 27897,
+      "path": "rslib/src/ankihub/http_client/mod.rs",
+      "blob_sha": "33f76e81f02cfa41febb813b2866ddbd15f47c11",
+      "size": 1875,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "cards_notes"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1073,
-      "path": "rslib/src/card/service.rs",
-      "blob_sha": "cd83b66ef3c2f167fc2f475718c1832f114d4c45",
-      "size": 6652,
+      "path": "rslib/src/ankihub/login.rs",
+      "blob_sha": "1fab8c0da206a36deed505ef282e25e91dd440be",
+      "size": 1641,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "cards_notes"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1074,
-      "path": "rslib/src/card/undo.rs",
-      "blob_sha": "8f95829e0aed22a6a0de65b3c8a639e7f6880c5d",
-      "size": 3047,
+      "path": "rslib/src/ankihub/mod.rs",
+      "blob_sha": "6290ff8d54eb32aeb449a2dfe6efb2156e88f177",
+      "size": 167,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "cards_notes"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1075,
-      "path": "rslib/src/card_rendering/mod.rs",
-      "blob_sha": "262f2a7c9b80779a3b66aca7ad3af11666733ea2",
-      "size": 4563,
+      "path": "rslib/src/backend/adding.rs",
+      "blob_sha": "f4dbbeb7644efe63c8250d5b0f74d1cc5f616905",
+      "size": 454,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "card_rendering"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1076,
-      "path": "rslib/src/card_rendering/parser.rs",
-      "blob_sha": "0ee66a9b172ec5b579d8b7194f4b2de86afc160d",
-      "size": 9999,
+      "path": "rslib/src/backend/ankidroid.rs",
+      "blob_sha": "6f47fdd1c63e2c3d3377076251a9ad38d06862e6",
+      "size": 2098,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "card_rendering"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1077,
-      "path": "rslib/src/card_rendering/service.rs",
-      "blob_sha": "84dbbe28baa52a76f08b17c1c6020f94fa87515b",
-      "size": 26861,
+      "path": "rslib/src/backend/ankihub.rs",
+      "blob_sha": "12228ed2d99d09e39c27cfee519b9773f1e5ef4c",
+      "size": 1123,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "card_rendering"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1078,
-      "path": "rslib/src/card_rendering/tts/mod.rs",
-      "blob_sha": "1477c61b672189894fde0fab9184a39845362fdc",
-      "size": 565,
+      "path": "rslib/src/backend/ankiweb.rs",
+      "blob_sha": "a830e896eb37f0699006291fff2287b82b62f2f4",
+      "size": 2089,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "card_rendering"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1079,
-      "path": "rslib/src/card_rendering/tts/other.rs",
-      "blob_sha": "61174765961021af3e4e33cd7f608721025742fc",
-      "size": 497,
+      "path": "rslib/src/backend/card_rendering.rs",
+      "blob_sha": "7acc7b158185a6a853f49341ebbe284e1f1c42d9",
+      "size": 1175,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "card_rendering"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1080,
-      "path": "rslib/src/card_rendering/tts/windows.rs",
-      "blob_sha": "5afb5cc2d6234f6a3f5ffbfa41986fdc6e6c6293",
-      "size": 3886,
+      "path": "rslib/src/backend/collection.rs",
+      "blob_sha": "e259c290d9ef147951651225d4ad87b3cc6d2d10",
+      "size": 3601,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "card_rendering"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1081,
-      "path": "rslib/src/card_rendering/writer.rs",
-      "blob_sha": "22fb1fb341456b45a35b14a0a6373ef71a5f7254",
-      "size": 7294,
+      "path": "rslib/src/backend/config.rs",
+      "blob_sha": "1dd8a28a45f382d7ea2b3ad0612a3fe0c4716006",
+      "size": 5832,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "card_rendering"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1082,
-      "path": "rslib/src/cloze.rs",
-      "blob_sha": "d56236cc266305d8b754a882a69741a94d7680b5",
-      "size": 28101,
+      "path": "rslib/src/backend/dbproxy.rs",
+      "blob_sha": "bde48b7ef3ad35c8876aec3f5dad957f0af79cad",
+      "size": 7187,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "cloze"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1083,
-      "path": "rslib/src/collection/backup.rs",
-      "blob_sha": "a2e6bcc7e5e5371ce86beb3a2dd908178a7c9106",
-      "size": 12039,
+      "path": "rslib/src/backend/error.rs",
+      "blob_sha": "cf0e164130bf750545f12e229b6fa9f298e085a7",
+      "size": 3367,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1084,
-      "path": "rslib/src/collection/mod.rs",
-      "blob_sha": "8acefd447fdbd9cc830c682a55ff50ca30295613",
-      "size": 7299,
+      "path": "rslib/src/backend/github.rs",
+      "blob_sha": "1791e408371ff734e8b11a11d179b9f365bb5493",
+      "size": 5824,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1085,
-      "path": "rslib/src/collection/service.rs",
-      "blob_sha": "a37360782ec0967ea4ee9e4b1b75203b21a9eb52",
-      "size": 2641,
+      "path": "rslib/src/backend/i18n.rs",
+      "blob_sha": "e189965da22549c61f4e89abbdc16125df53dc1d",
+      "size": 946,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1086,
-      "path": "rslib/src/collection/timestamps.rs",
-      "blob_sha": "7ea5fd9ccb8297f91b73f1456dfedf048eae60dc",
-      "size": 1846,
+      "path": "rslib/src/backend/import_export.rs",
+      "blob_sha": "932b0c31dbed08581f086a7268449933e3cdabb2",
+      "size": 1148,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1087,
-      "path": "rslib/src/collection/transact.rs",
-      "blob_sha": "2d98b6679599a9b2dc27b28661e9cd7e8141f60f",
-      "size": 2668,
+      "path": "rslib/src/backend/media.rs",
+      "blob_sha": "da10c8db1db8ef3a33223d238829d02a2d1bf6da",
+      "size": 1355,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1088,
-      "path": "rslib/src/collection/undo.rs",
-      "blob_sha": "ef2480e94ca26d50aa4b47141abbeff36b80aa49",
-      "size": 1500,
+      "path": "rslib/src/backend/mod.rs",
+      "blob_sha": "d0ef2ce3da68ab0dc962a44fc4b6b14cb43564f3",
+      "size": 5581,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1089,
-      "path": "rslib/src/config/bool.rs",
-      "blob_sha": "1be9b2556984386ecb5861f8ef64ec25a99bf96e",
-      "size": 2828,
+      "path": "rslib/src/backend/ops.rs",
+      "blob_sha": "3095d89cce1dd791d5ad229c199ee1386904eb96",
+      "size": 2469,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1090,
-      "path": "rslib/src/config/deck.rs",
-      "blob_sha": "a88ca61a7b5cce5f3e4a034cc05db8963a199562",
-      "size": 1284,
+      "path": "rslib/src/backend/sync.rs",
+      "blob_sha": "eb75e4beb97f660a02793afc1bf29352503701f7",
+      "size": 16567,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1091,
-      "path": "rslib/src/config/mod.rs",
-      "blob_sha": "1e507281ac8fd8a3d16ec02129f1aafb42be0cc9",
-      "size": 10617,
+      "path": "rslib/src/browser_table.rs",
+      "blob_sha": "9ce323234663e0f2c9f08f39b3009ac114bf30b0",
+      "size": 22867,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1092,
-      "path": "rslib/src/config/notetype.rs",
-      "blob_sha": "f9b70292d049b5fb5f182f5dd098fe786719c738",
-      "size": 2337,
+      "path": "rslib/src/card/mod.rs",
+      "blob_sha": "b77bdf8582ccf9b472fe6d1894d0449fe72e63e7",
+      "size": 27898,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "cards_notes"
     },
     {
       "index": 1093,
-      "path": "rslib/src/config/number.rs",
-      "blob_sha": "f7a0f7491c24376edaf20a9d858d5a3e91820025",
-      "size": 750,
+      "path": "rslib/src/card/service.rs",
+      "blob_sha": "041f8b5920d2b05b589f5b61f42d2dc1a62e8a08",
+      "size": 6653,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "cards_notes"
     },
     {
       "index": 1094,
-      "path": "rslib/src/config/schema11.rs",
-      "blob_sha": "afbc398e6858dc579ab7799cf3b7be36b6c72881",
-      "size": 1012,
+      "path": "rslib/src/card/undo.rs",
+      "blob_sha": "e3bdd6601104ec79877f580a0c69c0371cfbc57d",
+      "size": 3048,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "cards_notes"
     },
     {
       "index": 1095,
-      "path": "rslib/src/config/string.rs",
-      "blob_sha": "ea7d5c739111da780ad9176c2d7816aab817eccf",
-      "size": 1261,
+      "path": "rslib/src/card_rendering/mod.rs",
+      "blob_sha": "5e60bf7fe678e78ad7aa5a28cffb26eb2a7ad8bf",
+      "size": 4564,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "card_rendering"
     },
     {
       "index": 1096,
-      "path": "rslib/src/config/undo.rs",
-      "blob_sha": "8de01fc8ed31f68df4b63bb22f9d51caf263fce6",
-      "size": 3675,
+      "path": "rslib/src/card_rendering/parser.rs",
+      "blob_sha": "a507353c292caa9ef5c0e1ad49e60b96958fe6c7",
+      "size": 10000,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "card_rendering"
     },
     {
       "index": 1097,
-      "path": "rslib/src/dbcheck.rs",
-      "blob_sha": "383ade482fe91b75b45359d1b2f7046e4999613a",
-      "size": 22877,
+      "path": "rslib/src/card_rendering/service.rs",
+      "blob_sha": "aca4aaef5df2b265a098d38b695c5b803d81ca00",
+      "size": 26985,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "card_rendering"
+    },
+    {
+      "index": 1098,
+      "path": "rslib/src/card_rendering/tts/mod.rs",
+      "blob_sha": "ce6613f79cb72a619bbcd96e83e1d7a4ca839fb9",
+      "size": 566,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "card_rendering"
+    },
+    {
+      "index": 1099,
+      "path": "rslib/src/card_rendering/tts/other.rs",
+      "blob_sha": "6872b3e30232035071422e345bee87100d04da1e",
+      "size": 498,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "card_rendering"
+    },
+    {
+      "index": 1100,
+      "path": "rslib/src/card_rendering/tts/windows.rs",
+      "blob_sha": "b0615fe84f5958c604d832fa31c94724eac9c762",
+      "size": 3888,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "card_rendering"
+    },
+    {
+      "index": 1101,
+      "path": "rslib/src/card_rendering/writer.rs",
+      "blob_sha": "e84d76d93fda4d2f903054cc387ae63153f5155f",
+      "size": 7295,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "card_rendering"
+    },
+    {
+      "index": 1102,
+      "path": "rslib/src/cloze.rs",
+      "blob_sha": "7863c99eb90ad9820d0ff2448f0ffb10e98df277",
+      "size": 33618,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "cloze"
+    },
+    {
+      "index": 1103,
+      "path": "rslib/src/collection/backup.rs",
+      "blob_sha": "4dc54467b32c5efdef2464fea434e769a5db1522",
+      "size": 12040,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1098,
-      "path": "rslib/src/deckconfig/mod.rs",
-      "blob_sha": "3f4f888cce11aeb045d619593f63d3f9026fd385",
-      "size": 9988,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
-    },
-    {
-      "index": 1099,
-      "path": "rslib/src/deckconfig/schema11.rs",
-      "blob_sha": "b7ed0acaa806aac2ed0dddd0b8a61a0ab3322e56",
-      "size": 20141,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
-    },
-    {
-      "index": 1100,
-      "path": "rslib/src/deckconfig/service.rs",
-      "blob_sha": "2817cf61961f193b89827ede2a616d35fbf9c9cc",
-      "size": 7188,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
-    },
-    {
-      "index": 1101,
-      "path": "rslib/src/deckconfig/undo.rs",
-      "blob_sha": "fcffa9ed01ef9ed51de6d567049126b7181b41e6",
-      "size": 2350,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
-    },
-    {
-      "index": 1102,
-      "path": "rslib/src/deckconfig/update.rs",
-      "blob_sha": "f7c4ee3256febea1945c818868b1a3930f8a8ba6",
-      "size": 29580,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
-    },
-    {
-      "index": 1103,
-      "path": "rslib/src/decks/addupdate.rs",
-      "blob_sha": "bc36ce84b8e5bb047da88ae0373c67019fe87cba",
-      "size": 6465,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
-    },
-    {
       "index": 1104,
-      "path": "rslib/src/decks/counts.rs",
-      "blob_sha": "b1907b01e98520c530cca680d267c243b1846cb9",
-      "size": 1549,
+      "path": "rslib/src/collection/mod.rs",
+      "blob_sha": "49ddb08ac6e990f0e6a338c04f73b31b745cad2d",
+      "size": 7300,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1105,
-      "path": "rslib/src/decks/current.rs",
-      "blob_sha": "b8d9fd81e31dcb8f2aa54ecaa2fadb9405d2548e",
-      "size": 1358,
+      "path": "rslib/src/collection/service.rs",
+      "blob_sha": "48bc925804bee9c30bc49a7ad152babba9ef2023",
+      "size": 2642,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1106,
-      "path": "rslib/src/decks/filtered.rs",
-      "blob_sha": "250df60ae425fc58c694ab24fd1af59c3de1b8f9",
-      "size": 2525,
+      "path": "rslib/src/collection/timestamps.rs",
+      "blob_sha": "2e4a23eef83f9496928002676ceb599dd3cac14f",
+      "size": 1847,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1107,
-      "path": "rslib/src/decks/limits.rs",
-      "blob_sha": "0866a214c770ded1a45ac6fdd19346b82011f573",
-      "size": 12452,
+      "path": "rslib/src/collection/transact.rs",
+      "blob_sha": "4fdc59c0af373abd58df333ee8058bc5a7c65741",
+      "size": 2669,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1108,
-      "path": "rslib/src/decks/mod.rs",
-      "blob_sha": "44b5d9e593b2ce7ee2168faaba29682144c18645",
-      "size": 10569,
+      "path": "rslib/src/collection/undo.rs",
+      "blob_sha": "8db59b817d173324efb905ab555122f33195fa41",
+      "size": 1501,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1109,
-      "path": "rslib/src/decks/name.rs",
-      "blob_sha": "c7e79a78265c158871de9724b17875f6815e60a6",
-      "size": 9649,
+      "path": "rslib/src/config/bool.rs",
+      "blob_sha": "9803eb259f6351a64a965bf4a45df6fd859abaab",
+      "size": 2829,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1110,
-      "path": "rslib/src/decks/remove.rs",
-      "blob_sha": "a3bc78209b2350e4289859396de7234c65d4da1d",
-      "size": 2255,
+      "path": "rslib/src/config/deck.rs",
+      "blob_sha": "d56b73dec71990d78743f18258639e8da878c264",
+      "size": 1285,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1111,
-      "path": "rslib/src/decks/reparent.rs",
-      "blob_sha": "bfb3fee0505ed7c8eb7f9c1673c10e35b1a3e3bc",
-      "size": 2175,
+      "path": "rslib/src/config/mod.rs",
+      "blob_sha": "a5785289adae020fb76b3fce6a3558877d4bb158",
+      "size": 10618,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1112,
-      "path": "rslib/src/decks/schema11.rs",
-      "blob_sha": "3d4e30b96bc41694845b550ab0bfb1f7a9d3c145",
-      "size": 15387,
+      "path": "rslib/src/config/notetype.rs",
+      "blob_sha": "77173761de3cf1f20ab3eb334c3525a65b362ff5",
+      "size": 2338,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1113,
-      "path": "rslib/src/decks/service.rs",
-      "blob_sha": "43d42460b8b0eafbf867ddd7469368fddc5ea056",
-      "size": 37115,
+      "path": "rslib/src/config/number.rs",
+      "blob_sha": "aa86b1273d34683693cedd88ee30eb6f41275eb9",
+      "size": 751,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1114,
-      "path": "rslib/src/decks/stats.rs",
-      "blob_sha": "4169e6494953805f85beb662fa163e2190d61790",
-      "size": 2885,
+      "path": "rslib/src/config/schema11.rs",
+      "blob_sha": "48a0b63f69ce01d5e321d96682f1cbaa0ff64d61",
+      "size": 1013,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1115,
-      "path": "rslib/src/decks/tree.rs",
-      "blob_sha": "3d59a6d535069d3932b367c56ebe66b246bdf7f1",
-      "size": 16732,
+      "path": "rslib/src/config/string.rs",
+      "blob_sha": "9fd31c303013e019e182c360f6e5508a23249a1c",
+      "size": 1262,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1116,
-      "path": "rslib/src/decks/undo.rs",
-      "blob_sha": "a1ca3e171f12cee5d9254f0e7f2b7f074eec59ea",
-      "size": 3459,
+      "path": "rslib/src/config/undo.rs",
+      "blob_sha": "949cf4d53dc31e025e0a653e91b0cfc10c31e8dc",
+      "size": 3676,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "decks_deckconfig"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1117,
-      "path": "rslib/src/editor.rs",
-      "blob_sha": "4503a28c9cd18faf3a43ec235d678d9bf2dbab47",
-      "size": 3533,
+      "path": "rslib/src/dbcheck.rs",
+      "blob_sha": "ebf19f933065cbe568742a8d169e0c4bca29a18d",
+      "size": 22878,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
       "index": 1118,
-      "path": "rslib/src/error/db.rs",
-      "blob_sha": "a36cd1a605e9ba57fecaf95ec313e483f1676a79",
-      "size": 2942,
+      "path": "rslib/src/deckconfig/mod.rs",
+      "blob_sha": "b9bdcb2fdb22d1d1981296a4051971d3f730b03b",
+      "size": 16580,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
     },
     {
       "index": 1119,
-      "path": "rslib/src/error/filtered.rs",
-      "blob_sha": "c43b2c5d213579bb6cc54e283f7912d0906f9200",
-      "size": 1269,
+      "path": "rslib/src/deckconfig/schema11.rs",
+      "blob_sha": "7acc53f0cbab05a83f9b9908dab48c8f81441976",
+      "size": 20142,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
     },
     {
       "index": 1120,
-      "path": "rslib/src/error/invalid_input.rs",
-      "blob_sha": "970e1c692e6db5e6ae4a1976b53742b9b09f8fac",
-      "size": 3008,
+      "path": "rslib/src/deckconfig/service.rs",
+      "blob_sha": "19a5d73953125c8d378e3b7e5a2189b5a500d334",
+      "size": 20058,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
     },
     {
       "index": 1121,
-      "path": "rslib/src/error/mod.rs",
-      "blob_sha": "cdc3f4b03dd9d5cd85e3e84322f3d4f8dd22cbda",
-      "size": 10276,
+      "path": "rslib/src/deckconfig/undo.rs",
+      "blob_sha": "8e4d7eea123283281a0e6eb15dcfe325a8784aee",
+      "size": 6217,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
     },
     {
       "index": 1122,
-      "path": "rslib/src/error/network.rs",
-      "blob_sha": "bd2282ab95fd30c14a98aabc2325452bb06f0889",
-      "size": 8440,
+      "path": "rslib/src/deckconfig/update.rs",
+      "blob_sha": "3fd1fc6a5d7a9540d2cebd77a0be78569682e1b8",
+      "size": 29581,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
     },
     {
       "index": 1123,
-      "path": "rslib/src/error/not_found.rs",
-      "blob_sha": "aef05f63cbaf086169ce48d1c41f07847cd9ef23",
-      "size": 1987,
+      "path": "rslib/src/decks/addupdate.rs",
+      "blob_sha": "25c24421795d61c121541928e0a6ec1297d00bf7",
+      "size": 6466,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
     },
     {
       "index": 1124,
-      "path": "rslib/src/error/search.rs",
-      "blob_sha": "3eac7f994f6686373f8bd314d3c6a7f387632d11",
-      "size": 4967,
+      "path": "rslib/src/decks/counts.rs",
+      "blob_sha": "c02dc278e171e9aa314fdb2cddc16ac4d76d89a4",
+      "size": 1550,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
     },
     {
       "index": 1125,
-      "path": "rslib/src/error/windows.rs",
-      "blob_sha": "5a757ecde30d9d0dd91327c88e785114facea404",
-      "size": 791,
+      "path": "rslib/src/decks/current.rs",
+      "blob_sha": "f69ceb058af50e7d4d80c7eddb085f613beab5a9",
+      "size": 1359,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
     },
     {
       "index": 1126,
-      "path": "rslib/src/findreplace.rs",
-      "blob_sha": "e0f0d9332f7139aac675d47fa6c621f7133c9319",
-      "size": 5161,
+      "path": "rslib/src/decks/filtered.rs",
+      "blob_sha": "35f2e451da626a3601eb93f463ac06bc1a140d1b",
+      "size": 2526,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
     },
     {
       "index": 1127,
-      "path": "rslib/src/i18n/mod.rs",
-      "blob_sha": "fa79e1463484479502d3785a3ec63626b8efeb90",
-      "size": 153,
+      "path": "rslib/src/decks/limits.rs",
+      "blob_sha": "6f83d7a354858c39162207fda6d76e1585990fdb",
+      "size": 12453,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
     },
     {
       "index": 1128,
-      "path": "rslib/src/i18n/service.rs",
-      "blob_sha": "8aa8e9bb5aba23a2409e63fe63bc34b0659e7fb9",
-      "size": 2761,
+      "path": "rslib/src/decks/mod.rs",
+      "blob_sha": "8f73d7de9c510a716973de8e236000dba958f9b3",
+      "size": 10570,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
+    },
+    {
+      "index": 1129,
+      "path": "rslib/src/decks/name.rs",
+      "blob_sha": "2dac328089c4fcbee47064242deb804a01c221ba",
+      "size": 9650,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
+    },
+    {
+      "index": 1130,
+      "path": "rslib/src/decks/remove.rs",
+      "blob_sha": "fdeb55b2c80d1cddeebc10b4211a567cf8d0da86",
+      "size": 2256,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
+    },
+    {
+      "index": 1131,
+      "path": "rslib/src/decks/reparent.rs",
+      "blob_sha": "72fabd44af730b4a17c982f4c4b71db1acd94788",
+      "size": 2176,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
+    },
+    {
+      "index": 1132,
+      "path": "rslib/src/decks/schema11.rs",
+      "blob_sha": "23976d178015e0a50326964ff381eaed3f9032f1",
+      "size": 15388,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
+    },
+    {
+      "index": 1133,
+      "path": "rslib/src/decks/service.rs",
+      "blob_sha": "260e088627564f2ba085ff2af379430cc9bc5e16",
+      "size": 37116,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
+    },
+    {
+      "index": 1134,
+      "path": "rslib/src/decks/stats.rs",
+      "blob_sha": "c4e98b1f160140fe101baace0988938173d022f2",
+      "size": 2886,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
+    },
+    {
+      "index": 1135,
+      "path": "rslib/src/decks/tree.rs",
+      "blob_sha": "2fd258d62fba97680864f5f958d54cb43dc03034",
+      "size": 16733,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
+    },
+    {
+      "index": 1136,
+      "path": "rslib/src/decks/undo.rs",
+      "blob_sha": "964edb479bdc1b66e61094c67725b0d92d991b25",
+      "size": 3460,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "decks_deckconfig"
+    },
+    {
+      "index": 1137,
+      "path": "rslib/src/editor.rs",
+      "blob_sha": "01089d96a72cdbfbe51fea98ebb032d9c42d8edf",
+      "size": 3534,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1129,
+      "index": 1138,
+      "path": "rslib/src/error/db.rs",
+      "blob_sha": "77276feb891fe6b86d79f85ef3994be80457c4a3",
+      "size": 2943,
+      "repository_area": "rslib",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1139,
+      "path": "rslib/src/error/filtered.rs",
+      "blob_sha": "30ae64ba3fb876ed464dcde489904bcf80aad579",
+      "size": 1270,
+      "repository_area": "rslib",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1140,
+      "path": "rslib/src/error/invalid_input.rs",
+      "blob_sha": "7b30f662cf037a3674bf2900edd5ad50094f6ea0",
+      "size": 3009,
+      "repository_area": "rslib",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1141,
+      "path": "rslib/src/error/mod.rs",
+      "blob_sha": "25ba8674fa7f0f4a48e7c204e86167c15e5221b6",
+      "size": 10277,
+      "repository_area": "rslib",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1142,
+      "path": "rslib/src/error/network.rs",
+      "blob_sha": "2df2da138e9205c559d596c4f98439a79fcacb1e",
+      "size": 8441,
+      "repository_area": "rslib",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1143,
+      "path": "rslib/src/error/not_found.rs",
+      "blob_sha": "516bdd3650c96de5fd59b4bd47b7348dad1acb0e",
+      "size": 1988,
+      "repository_area": "rslib",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1144,
+      "path": "rslib/src/error/search.rs",
+      "blob_sha": "15ee3e64a37b00f3e1e9c62b19669cb2b6752580",
+      "size": 4968,
+      "repository_area": "rslib",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1145,
+      "path": "rslib/src/error/windows.rs",
+      "blob_sha": "5bbc9dd2193d1680a48825e4d972371e7759b763",
+      "size": 792,
+      "repository_area": "rslib",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1146,
+      "path": "rslib/src/findreplace.rs",
+      "blob_sha": "febbd40286efd923321a571b6d35973920aba12c",
+      "size": 5162,
+      "repository_area": "rslib",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1147,
+      "path": "rslib/src/i18n/mod.rs",
+      "blob_sha": "1895a5d3405d69d345a9d3e5d62244d0d42e0c80",
+      "size": 154,
+      "repository_area": "rslib",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1148,
+      "path": "rslib/src/i18n/service.rs",
+      "blob_sha": "38797066df3a46ba5d7200b029b22ba0cdf19aaf",
+      "size": 2762,
+      "repository_area": "rslib",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1149,
       "path": "rslib/src/image_occlusion/imagedata.rs",
-      "blob_sha": "770144b7e8ae7e637b9f921cebbc328c571b6e0b",
-      "size": 7787,
+      "blob_sha": "5e67095bdc7db5a670d88eaaa2af69f5b7711fd9",
+      "size": 7788,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "image_occlusion"
     },
     {
-      "index": 1130,
+      "index": 1150,
       "path": "rslib/src/image_occlusion/imageocclusion.rs",
-      "blob_sha": "55b1c99507a5bc002d6329b7fb93ed0b7b7d921c",
-      "size": 6137,
+      "blob_sha": "fdd29eb319bdb85cc3b76002eea6c2a13117a913",
+      "size": 6132,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "image_occlusion"
     },
     {
-      "index": 1131,
+      "index": 1151,
       "path": "rslib/src/image_occlusion/mod.rs",
-      "blob_sha": "3dc23167beee4f523584c78993349511b567668e",
-      "size": 211,
+      "blob_sha": "a4fcf8000071da63875a46967ce8f480ae52fc75",
+      "size": 212,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "image_occlusion"
     },
     {
-      "index": 1132,
+      "index": 1152,
       "path": "rslib/src/image_occlusion/notetype.css",
       "blob_sha": "fbd34ad90e509b8d3d464ec83491b8d67f3bcc04",
       "size": 392,
@@ -1194,385 +1374,385 @@
       "cards_category": "image_occlusion"
     },
     {
-      "index": 1133,
-      "path": "rslib/src/image_occlusion/notetype.rs",
-      "blob_sha": "5537c90faa0541e6a0ccbc97b078a42235c6a09b",
-      "size": 4407,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "image_occlusion"
-    },
-    {
-      "index": 1134,
-      "path": "rslib/src/image_occlusion/service.rs",
-      "blob_sha": "ee17d074c0765ea48bf5606c2be8726862a028bd",
-      "size": 2356,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "image_occlusion"
-    },
-    {
-      "index": 1135,
-      "path": "rslib/src/import_export/gather.rs",
-      "blob_sha": "70e4b3f4ad88f32aea46cdcb372d891581a5c8b2",
-      "size": 13625,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1136,
-      "path": "rslib/src/import_export/insert.rs",
-      "blob_sha": "476ad42bc499b0270e9c974a1943fc73ffe2ed8e",
-      "size": 1842,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1137,
-      "path": "rslib/src/import_export/mod.rs",
-      "blob_sha": "6d4108e0d200400af930113c2ee339a29d21a983",
-      "size": 2599,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1138,
-      "path": "rslib/src/import_export/package/apkg/export.rs",
-      "blob_sha": "eeb60a369514c55470103d0d4054256f8c4f8358",
-      "size": 3435,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1139,
-      "path": "rslib/src/import_export/package/apkg/import/cards.rs",
-      "blob_sha": "e91695e143dc6d0cac731fa41ae16d1852cc8f39",
-      "size": 6302,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1140,
-      "path": "rslib/src/import_export/package/apkg/import/decks.rs",
-      "blob_sha": "38a62dc922f9c9aa814b8a4dd279d270260fa8b0",
-      "size": 9956,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1141,
-      "path": "rslib/src/import_export/package/apkg/import/media.rs",
-      "blob_sha": "20543e07498d67e4b75c8d91c8c7092c429f6de1",
-      "size": 5027,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1142,
-      "path": "rslib/src/import_export/package/apkg/import/mod.rs",
-      "blob_sha": "9c8e707ccf828641ba0cdf1e88207baeba831d85",
-      "size": 5518,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1143,
-      "path": "rslib/src/import_export/package/apkg/import/notes.rs",
-      "blob_sha": "d4464c04d5d43252bc8bb6ce9fffd4dc235a296e",
-      "size": 39033,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1144,
-      "path": "rslib/src/import_export/package/apkg/mod.rs",
-      "blob_sha": "0ac21fac7f7da49a5fb2d20173ccff27dc703e10",
-      "size": 199,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1145,
-      "path": "rslib/src/import_export/package/apkg/tests.rs",
-      "blob_sha": "68f982b99edd0ca47680c9e9a7e280153f7d2fd4",
-      "size": 7804,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1146,
-      "path": "rslib/src/import_export/package/colpkg/export.rs",
-      "blob_sha": "20f25a1c1a6a028a8c847041662a0860329dc81b",
-      "size": 9774,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1147,
-      "path": "rslib/src/import_export/package/colpkg/import.rs",
-      "blob_sha": "5ae8b4c8e417faddcbc432c689acd5a6c039822e",
-      "size": 5450,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1148,
-      "path": "rslib/src/import_export/package/colpkg/mod.rs",
-      "blob_sha": "5416047de2623b41fee01af1612312aa9417ca9c",
-      "size": 187,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1149,
-      "path": "rslib/src/import_export/package/colpkg/tests.rs",
-      "blob_sha": "ccfe9adaf718864f614d236ea3aed344b844400e",
-      "size": 3220,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1150,
-      "path": "rslib/src/import_export/package/media.rs",
-      "blob_sha": "8a7e5b72608389993aeee9397b71b893cbfa957a",
-      "size": 10887,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1151,
-      "path": "rslib/src/import_export/package/meta.rs",
-      "blob_sha": "1b8797471e51cb1633ed4648cc2ab3c8a4c50ab7",
-      "size": 3797,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
-      "index": 1152,
-      "path": "rslib/src/import_export/package/mod.rs",
-      "blob_sha": "935fc7e9cac5ffd9025ba25fb12bd919e96c7f13",
-      "size": 736,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
-    },
-    {
       "index": 1153,
-      "path": "rslib/src/import_export/service.rs",
-      "blob_sha": "7754d5d8db016360d5da28002b7cca6a755e3fec",
-      "size": 16107,
+      "path": "rslib/src/image_occlusion/notetype.rs",
+      "blob_sha": "1a4601733e45fef7ff1a10d592ca92a203723731",
+      "size": 4408,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
+      "cards_category": "image_occlusion"
     },
     {
       "index": 1154,
-      "path": "rslib/src/import_export/text/csv/export.rs",
-      "blob_sha": "5cb902b1fb43223d9a7d649e4be48d1569426eb3",
-      "size": 23450,
+      "path": "rslib/src/image_occlusion/service.rs",
+      "blob_sha": "8950323544f3b503df7d62ec93d5e58d7842b373",
+      "size": 2357,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "import_export"
+      "cards_category": "image_occlusion"
     },
     {
       "index": 1155,
-      "path": "rslib/src/import_export/text/csv/import.rs",
-      "blob_sha": "31dee84e498df99093c29efdf46b7cfb0a90811a",
-      "size": 12533,
+      "path": "rslib/src/import_export/gather.rs",
+      "blob_sha": "d905a6a07ea5374aa44138fe17f9518ffe578057",
+      "size": 13626,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "import_export"
     },
     {
       "index": 1156,
-      "path": "rslib/src/import_export/text/csv/metadata.rs",
-      "blob_sha": "ba6add45392409dfdf73d639fdfe254a2dd979fc",
-      "size": 31389,
+      "path": "rslib/src/import_export/insert.rs",
+      "blob_sha": "afccf9a8199f48a3f9f9b2376fb65ca11f881135",
+      "size": 1843,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "import_export"
     },
     {
       "index": 1157,
-      "path": "rslib/src/import_export/text/csv/mod.rs",
-      "blob_sha": "ba4e309bb5611a8bd35d5c72ed7f610a038c7675",
-      "size": 172,
+      "path": "rslib/src/import_export/mod.rs",
+      "blob_sha": "7be4fa46f977eac62c1e6e0468c438660b685a2e",
+      "size": 2600,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "import_export"
     },
     {
       "index": 1158,
-      "path": "rslib/src/import_export/text/import.rs",
-      "blob_sha": "1e6f85b3f2a71c6513d1c7127c379d6c1136d3e6",
-      "size": 28933,
+      "path": "rslib/src/import_export/package/apkg/export.rs",
+      "blob_sha": "089b8451b7982904259cff04ed452fad2d2a7935",
+      "size": 3436,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "import_export"
     },
     {
       "index": 1159,
-      "path": "rslib/src/import_export/text/json.rs",
-      "blob_sha": "1abf49f5f0a8d936ee9bf34c7b26180b288f26c3",
-      "size": 798,
+      "path": "rslib/src/import_export/package/apkg/import/cards.rs",
+      "blob_sha": "3e395208c5af167a48ce6741917a55eab779d2f5",
+      "size": 6303,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "import_export"
     },
     {
       "index": 1160,
-      "path": "rslib/src/import_export/text/mod.rs",
-      "blob_sha": "fdf94971acbf9d89a9cc06ee7e826f94ec71c1b3",
-      "size": 2502,
+      "path": "rslib/src/import_export/package/apkg/import/decks.rs",
+      "blob_sha": "5a4196ba16762855d1fc704d82642ff85153df63",
+      "size": 9957,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "import_export"
     },
     {
       "index": 1161,
-      "path": "rslib/src/latex.rs",
-      "blob_sha": "02056b7219e225bebd59d30a7528194e009ba0c9",
-      "size": 4301,
+      "path": "rslib/src/import_export/package/apkg/import/media.rs",
+      "blob_sha": "0eeed80824aa256f2c0a5e46ea82fa2c08d43d41",
+      "size": 5028,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
     },
     {
       "index": 1162,
-      "path": "rslib/src/lib.rs",
-      "blob_sha": "2d6484ab0ddfeabfc073401a579680b2e5894249",
-      "size": 1144,
+      "path": "rslib/src/import_export/package/apkg/import/mod.rs",
+      "blob_sha": "a8a1fdfe767ab89747f1a6e77c3e7040542b665f",
+      "size": 5597,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
     },
     {
       "index": 1163,
-      "path": "rslib/src/links.rs",
-      "blob_sha": "5b72c2b62d17de07c8454e302d04e86f05551186",
-      "size": 2382,
+      "path": "rslib/src/import_export/package/apkg/import/notes.rs",
+      "blob_sha": "47bf2c17589b6ab2a44a38be7aba9f36342edb0c",
+      "size": 39034,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
     },
     {
       "index": 1164,
-      "path": "rslib/src/log.rs",
-      "blob_sha": "fedc597c4c248f2fb538f3fbb0cfaaaa5c8d1b8b",
-      "size": 2598,
+      "path": "rslib/src/import_export/package/apkg/mod.rs",
+      "blob_sha": "ddb8eef31a31ad296fe832a9acc63b7461e5e42a",
+      "size": 200,
       "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
     },
     {
       "index": 1165,
-      "path": "rslib/src/markdown.rs",
-      "blob_sha": "88bb211f30c3d080a7fcf65ef422e60232068bb1",
-      "size": 389,
+      "path": "rslib/src/import_export/package/apkg/tests.rs",
+      "blob_sha": "bb5489e75921455721c6364f41c6f918a12f2f5e",
+      "size": 7805,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
+    },
+    {
+      "index": 1166,
+      "path": "rslib/src/import_export/package/colpkg/export.rs",
+      "blob_sha": "97db7951ada6c500f2d93a47bdcc76c3bebfce72",
+      "size": 9811,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
+    },
+    {
+      "index": 1167,
+      "path": "rslib/src/import_export/package/colpkg/import.rs",
+      "blob_sha": "2e5b613c85115548a885132d86ffd6ebb4f282a5",
+      "size": 5505,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
+    },
+    {
+      "index": 1168,
+      "path": "rslib/src/import_export/package/colpkg/mod.rs",
+      "blob_sha": "a067eadfe642efc890d6e963dd485c1db13b01f0",
+      "size": 188,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
+    },
+    {
+      "index": 1169,
+      "path": "rslib/src/import_export/package/colpkg/tests.rs",
+      "blob_sha": "3b0be8bc4a465b9c397759c20f0a070c0bf9a1ae",
+      "size": 3221,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
+    },
+    {
+      "index": 1170,
+      "path": "rslib/src/import_export/package/media.rs",
+      "blob_sha": "5ff6479abd2b93308cb05005fa81845796e79fae",
+      "size": 10888,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
+    },
+    {
+      "index": 1171,
+      "path": "rslib/src/import_export/package/meta.rs",
+      "blob_sha": "16f630ac04c132898f9e649dafa2f06a24790c3a",
+      "size": 3798,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
+    },
+    {
+      "index": 1172,
+      "path": "rslib/src/import_export/package/mod.rs",
+      "blob_sha": "144394b41d83d1533520ce4439266e6831fb910e",
+      "size": 737,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
+    },
+    {
+      "index": 1173,
+      "path": "rslib/src/import_export/service.rs",
+      "blob_sha": "76b745e8f28ca7f0a316cb20d4d11296ac196a4b",
+      "size": 16108,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
+    },
+    {
+      "index": 1174,
+      "path": "rslib/src/import_export/text/csv/export.rs",
+      "blob_sha": "19a773e3f6bd5a7a126e87a8ca93499d2b0c9c2d",
+      "size": 23451,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
+    },
+    {
+      "index": 1175,
+      "path": "rslib/src/import_export/text/csv/import.rs",
+      "blob_sha": "c7798098f321cfa13f2caaf95d2edee919d73b7f",
+      "size": 12534,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
+    },
+    {
+      "index": 1176,
+      "path": "rslib/src/import_export/text/csv/metadata.rs",
+      "blob_sha": "dc67fe935544cf8a5165804036180185c321c1c9",
+      "size": 31347,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
+    },
+    {
+      "index": 1177,
+      "path": "rslib/src/import_export/text/csv/mod.rs",
+      "blob_sha": "3841a84cd7ddd87fa5c4dd7af57940ab69878b70",
+      "size": 173,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
+    },
+    {
+      "index": 1178,
+      "path": "rslib/src/import_export/text/import.rs",
+      "blob_sha": "acf2cc4269d04938a21c5745198a83af7494615a",
+      "size": 28934,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
+    },
+    {
+      "index": 1179,
+      "path": "rslib/src/import_export/text/json.rs",
+      "blob_sha": "4f9803723c4bf681c1f177b56a8d3c8c2f6cc836",
+      "size": 799,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
+    },
+    {
+      "index": 1180,
+      "path": "rslib/src/import_export/text/mod.rs",
+      "blob_sha": "b4e6b1ac5ae4efad151eca285cbaa48a33744e9e",
+      "size": 2503,
+      "repository_area": "rslib",
+      "cards_scope": "CARDS_RUNTIME",
+      "cards_category": "import_export"
+    },
+    {
+      "index": 1181,
+      "path": "rslib/src/latex.rs",
+      "blob_sha": "e4590ed93324c4fa475f222641463e5bb55dca25",
+      "size": 4302,
       "repository_area": "rslib",
       "cards_scope": "OUTSIDE_CARDS_RUNTIME",
       "cards_category": null
     },
     {
-      "index": 1166,
+      "index": 1182,
+      "path": "rslib/src/lib.rs",
+      "blob_sha": "1c7eca1e8055a7e7dc8cb629a1fb77deaee0292a",
+      "size": 1145,
+      "repository_area": "rslib",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1183,
+      "path": "rslib/src/links.rs",
+      "blob_sha": "c3f6fdc534021d47de5ae86cf1a970a4af4d1d06",
+      "size": 2262,
+      "repository_area": "rslib",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1184,
+      "path": "rslib/src/log.rs",
+      "blob_sha": "cc7b8d50d79018021ae3e591392049b7e03f9fcb",
+      "size": 2599,
+      "repository_area": "rslib",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1185,
+      "path": "rslib/src/markdown.rs",
+      "blob_sha": "3fee06f1c47385993b571d6ab0c587cb49cc90ce",
+      "size": 390,
+      "repository_area": "rslib",
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
+    },
+    {
+      "index": 1186,
       "path": "rslib/src/media/check.rs",
-      "blob_sha": "470cade283850cb012a81dd2b89c40c4950d51f9",
-      "size": 35622,
+      "blob_sha": "aaf927c3ed1392122eeaa57ff8eaff3341c31193",
+      "size": 35623,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "media"
     },
     {
-      "index": 1167,
+      "index": 1187,
       "path": "rslib/src/media/files.rs",
-      "blob_sha": "29ad81ff2281930abd2300178e7fee4b541e13ea",
-      "size": 17220,
+      "blob_sha": "9b98d82e25b05e5fddf211ac4ede757ae42edc7b",
+      "size": 18667,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "media"
     },
     {
-      "index": 1168,
+      "index": 1188,
       "path": "rslib/src/media/mod.rs",
-      "blob_sha": "8a599fbecc483aad4e3327aad0a6ca3be0d52626",
-      "size": 6036,
+      "blob_sha": "f4a89cecf6579be9dfc0397a56b9793770de242f",
+      "size": 6037,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "media"
     },
     {
-      "index": 1169,
+      "index": 1189,
       "path": "rslib/src/media/service.rs",
-      "blob_sha": "e25282b81ac269ea3074314040dd086bd1999c95",
-      "size": 9737,
+      "blob_sha": "ab2fe21223ce11ea7cac6a8a2dd7239755bcf60d",
+      "size": 9738,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "media"
     },
     {
-      "index": 1170,
+      "index": 1190,
       "path": "rslib/src/notes/mod.rs",
-      "blob_sha": "32e282705ebf3b04df524c34211a86bc4cc6af74",
-      "size": 38737,
+      "blob_sha": "99b9bc6dc2c68fe46fc2bc0397c69d19d2364103",
+      "size": 38738,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "cards_notes"
     },
     {
-      "index": 1171,
+      "index": 1191,
       "path": "rslib/src/notes/service.rs",
-      "blob_sha": "674b114034b7cf6fd1e38456013c370a3b3264dc",
-      "size": 17742,
+      "blob_sha": "15f98406ab7aa1d8f733b287fcbef6e11695bdf4",
+      "size": 17743,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "cards_notes"
     },
     {
-      "index": 1172,
+      "index": 1192,
       "path": "rslib/src/notes/undo.rs",
-      "blob_sha": "7807042d8e0f3b99fabec843f21034480f2b4d71",
-      "size": 5099,
+      "blob_sha": "d0c2fe7cba32ed67af581cb468ae3b560236d589",
+      "size": 5100,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "cards_notes"
     },
     {
-      "index": 1173,
+      "index": 1193,
       "path": "rslib/src/notetype/cardgen.rs",
-      "blob_sha": "bb6db2d7d8987529f2280e5b309cff9ae8bdf5a1",
-      "size": 19178,
+      "blob_sha": "82b3cf3f459db6885ac37d61a7df8ba73deade9a",
+      "size": 20658,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "notetypes"
     },
     {
-      "index": 1174,
+      "index": 1194,
       "path": "rslib/src/notetype/checks.rs",
-      "blob_sha": "5442d1b443600fb962efa8052fdf851741a0d44d",
-      "size": 3928,
+      "blob_sha": "f72e154975f92d70f36b51d4b424376f3e8ad692",
+      "size": 3929,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "notetypes"
     },
     {
-      "index": 1175,
+      "index": 1195,
       "path": "rslib/src/notetype/cloze_styling.css",
       "blob_sha": "10b20b6cacb7e4d5ce986e9c8da2aaaa08f38d8a",
       "size": 95,
@@ -1581,25 +1761,25 @@
       "cards_category": "notetypes"
     },
     {
-      "index": 1176,
+      "index": 1196,
       "path": "rslib/src/notetype/emptycards.rs",
-      "blob_sha": "741d456e090eb977d7b7b525babe1260097675dc",
-      "size": 8098,
+      "blob_sha": "bf526f91bd1090259b0b12430ce687a4840a7b3f",
+      "size": 8099,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "notetypes"
     },
     {
-      "index": 1177,
+      "index": 1197,
       "path": "rslib/src/notetype/fields.rs",
-      "blob_sha": "2d3419d73ab0e5ab08dcf6e1b30ac5b342fe720a",
-      "size": 2509,
+      "blob_sha": "517f04cd926c45b1318773e6bbd47e642fe23136",
+      "size": 2510,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "notetypes"
     },
     {
-      "index": 1178,
+      "index": 1198,
       "path": "rslib/src/notetype/header.tex",
       "blob_sha": "0191618753c564fe9c3dbb6582192f54061019d1",
       "size": 178,
@@ -1608,88 +1788,88 @@
       "cards_category": "notetypes"
     },
     {
-      "index": 1179,
+      "index": 1199,
       "path": "rslib/src/notetype/merge.rs",
-      "blob_sha": "a15e0844928372eae964cbe75b5dc40c1edf736c",
-      "size": 8085,
+      "blob_sha": "4e77298eb8ab87c7f26b4476c7bba310ddf1399f",
+      "size": 8086,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "notetypes"
     },
     {
-      "index": 1180,
+      "index": 1200,
       "path": "rslib/src/notetype/mod.rs",
-      "blob_sha": "c43739cdef9956c5403139c05addbda66822898d",
-      "size": 32625,
+      "blob_sha": "e3758a54f7673c7d1bbbe867b5723177d820a410",
+      "size": 32626,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "notetypes"
     },
     {
-      "index": 1181,
+      "index": 1201,
       "path": "rslib/src/notetype/notetypechange.rs",
-      "blob_sha": "7076a9ec62e449bef127c1b52323685d366f1ac8",
-      "size": 17873,
+      "blob_sha": "d4122e3a90ef3d31073813bd621c5c0fd4e9bea7",
+      "size": 17874,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "notetypes"
     },
     {
-      "index": 1182,
+      "index": 1202,
       "path": "rslib/src/notetype/render.rs",
-      "blob_sha": "19f5208dc071ab511b3a81e97d67ac91d1578fa2",
-      "size": 8421,
+      "blob_sha": "8b6560775579558e2e0c9b8160204257c854bca7",
+      "size": 8422,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "notetypes"
     },
     {
-      "index": 1183,
+      "index": 1203,
       "path": "rslib/src/notetype/restore.rs",
-      "blob_sha": "38ce51a06945a948709155aa8e1739758c9ffb74",
-      "size": 3600,
+      "blob_sha": "ef32f04d920b254b0ca59e0edc7acfd6a5c93166",
+      "size": 3601,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "notetypes"
     },
     {
-      "index": 1184,
+      "index": 1204,
       "path": "rslib/src/notetype/schema11.rs",
-      "blob_sha": "8d713cbe7dc9e48afeab4f1fecd95345a2ac741a",
-      "size": 14053,
+      "blob_sha": "6dfa4d12fa0a3deecac5f7dd5a9eabfd2c7c71b1",
+      "size": 14054,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "notetypes"
     },
     {
-      "index": 1185,
+      "index": 1205,
       "path": "rslib/src/notetype/schemachange.rs",
-      "blob_sha": "1d1a72d65b9f7e0d8838cc20afa438ff78e8c5cb",
-      "size": 11129,
+      "blob_sha": "d304195c72ec0d287dc38c871d448f066f8b6f5c",
+      "size": 11130,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "notetypes"
     },
     {
-      "index": 1186,
+      "index": 1206,
       "path": "rslib/src/notetype/service.rs",
-      "blob_sha": "9cbc382ffae687afe480d2f2ffd8ea84fc4c4c49",
-      "size": 33069,
+      "blob_sha": "bc9d2435fe713eab92f414acad660b9e90ff9e4c",
+      "size": 33070,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "notetypes"
     },
     {
-      "index": 1187,
+      "index": 1207,
       "path": "rslib/src/notetype/stock.rs",
-      "blob_sha": "b27881809fa6e2e6dd62a4bceeb786c0c35a0baf",
-      "size": 6295,
+      "blob_sha": "9ff0ea7e91e06450ad55b5011135c57daaed1f6b",
+      "size": 6296,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "notetypes"
     },
     {
-      "index": 1188,
+      "index": 1208,
       "path": "rslib/src/notetype/styling.css",
       "blob_sha": "b14c636533977ad6e7b37b16a35247189bc23900",
       "size": 148,
@@ -1698,559 +1878,379 @@
       "cards_category": "notetypes"
     },
     {
-      "index": 1189,
-      "path": "rslib/src/notetype/templates.rs",
-      "blob_sha": "26f6c3de2d0d31cb575c40a8c536e8ee850bf6bd",
-      "size": 3623,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "notetypes"
-    },
-    {
-      "index": 1190,
-      "path": "rslib/src/notetype/undo.rs",
-      "blob_sha": "99f76f944fac1a2046b246a5c4f08ddc22b2cec0",
-      "size": 2499,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "notetypes"
-    },
-    {
-      "index": 1191,
-      "path": "rslib/src/ops.rs",
-      "blob_sha": "be27b649a6e0a0810529aa9af61b2b5fbaa7e25b",
-      "size": 5752,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1192,
-      "path": "rslib/src/preferences.rs",
-      "blob_sha": "96be8e46120f3523f1053e9c99454e424b399399",
-      "size": 6650,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1193,
-      "path": "rslib/src/prelude.rs",
-      "blob_sha": "ee6255f7f1c4144b50c8b4b708d8d0ed0094a8be",
-      "size": 1258,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1194,
-      "path": "rslib/src/progress.rs",
-      "blob_sha": "97d98615b46dc915f729e00bdfa4e5c948bd6432",
-      "size": 13581,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1195,
-      "path": "rslib/src/revlog/mod.rs",
-      "blob_sha": "3e22890b10c1cb5f15acd08d53351e1d36b39b8e",
-      "size": 6074,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1196,
-      "path": "rslib/src/revlog/undo.rs",
-      "blob_sha": "71602f0cc28674a95241035f7995c016cb086bc4",
-      "size": 1605,
-      "repository_area": "rslib",
-      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
-      "cards_category": null
-    },
-    {
-      "index": 1197,
-      "path": "rslib/src/scheduler/answering/current.rs",
-      "blob_sha": "65eb8704498acb52efc09442a43412317f128191",
-      "size": 5418,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
-    },
-    {
-      "index": 1198,
-      "path": "rslib/src/scheduler/answering/learning.rs",
-      "blob_sha": "3283dc3ee466089a2105cded86592c1d5bbf196b",
-      "size": 3125,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
-    },
-    {
-      "index": 1199,
-      "path": "rslib/src/scheduler/answering/mod.rs",
-      "blob_sha": "ff81d86fa67f8cf24efce1c27d199f7e80522856",
-      "size": 38739,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
-    },
-    {
-      "index": 1200,
-      "path": "rslib/src/scheduler/answering/preview.rs",
-      "blob_sha": "586223af95c9909157e7fd165c0c1a4b22ab2323",
-      "size": 4453,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
-    },
-    {
-      "index": 1201,
-      "path": "rslib/src/scheduler/answering/relearning.rs",
-      "blob_sha": "ec74a5fec2d36d4945752fa70e88a5d192ad56c2",
-      "size": 1843,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
-    },
-    {
-      "index": 1202,
-      "path": "rslib/src/scheduler/answering/review.rs",
-      "blob_sha": "ef7aec616d725f0a98553c49b0190e57d3e68f69",
-      "size": 1332,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
-    },
-    {
-      "index": 1203,
-      "path": "rslib/src/scheduler/answering/revlog.rs",
-      "blob_sha": "db14e60becba48e294f482540dd486f5d3c43ba9",
-      "size": 1623,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
-    },
-    {
-      "index": 1204,
-      "path": "rslib/src/scheduler/bury_and_suspend.rs",
-      "blob_sha": "8511995086d210afe1a43803d5dfe9209c3fe278",
-      "size": 6989,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
-    },
-    {
-      "index": 1205,
-      "path": "rslib/src/scheduler/congrats.rs",
-      "blob_sha": "721bd417b4a911a20efcbbf29859d16016ad767f",
-      "size": 2239,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
-    },
-    {
-      "index": 1206,
-      "path": "rslib/src/scheduler/filtered/card.rs",
-      "blob_sha": "d07aeabeb38546ea3993a4774938c353eac715c6",
-      "size": 2659,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
-    },
-    {
-      "index": 1207,
-      "path": "rslib/src/scheduler/filtered/custom_study.rs",
-      "blob_sha": "e8e085c49ab6384f6382ebd129919ad7ebc31df0",
-      "size": 13598,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
-    },
-    {
-      "index": 1208,
-      "path": "rslib/src/scheduler/filtered/mod.rs",
-      "blob_sha": "8d009c954c1f2bb8f52ef52d73ce2d32b8c05490",
-      "size": 8754,
-      "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
-    },
-    {
       "index": 1209,
-      "path": "rslib/src/scheduler/fsrs/error.rs",
-      "blob_sha": "404ee36054a216b0aa5434d7ff0f182a717b0b8c",
-      "size": 984,
+      "path": "rslib/src/notetype/templates.rs",
+      "blob_sha": "88b5bc51eae146c9847f4c78894b122911fd8522",
+      "size": 3624,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
+      "cards_category": "notetypes"
     },
     {
       "index": 1210,
-      "path": "rslib/src/scheduler/fsrs/memory_state.rs",
-      "blob_sha": "0ed80bcb41902743ea913323e0d2a70a6c2e7a42",
-      "size": 27113,
+      "path": "rslib/src/notetype/undo.rs",
+      "blob_sha": "2913f0b00999fab733221d5f3434691fd816ef77",
+      "size": 2500,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
+      "cards_category": "notetypes"
     },
     {
       "index": 1211,
-      "path": "rslib/src/scheduler/fsrs/mod.rs",
-      "blob_sha": "859adabf9cd90a38fa453cfa936a3498b5be7de6",
-      "size": 259,
+      "path": "rslib/src/ops.rs",
+      "blob_sha": "be70366143f4834c9cbeda81e0992cec8712d082",
+      "size": 5753,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1212,
-      "path": "rslib/src/scheduler/fsrs/params.rs",
-      "blob_sha": "22d1c3054b76b6366ab8cf1e6bc88114654e8362",
-      "size": 32255,
+      "path": "rslib/src/preferences.rs",
+      "blob_sha": "9890fdbaa2e8afb17bbdeb3a4ac4aa2b9aae77ee",
+      "size": 6651,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1213,
-      "path": "rslib/src/scheduler/fsrs/rescheduler.rs",
-      "blob_sha": "37c824230eb9e78c0e7d96fe252bccb9f63c6070",
-      "size": 6844,
+      "path": "rslib/src/prelude.rs",
+      "blob_sha": "e8173bee0253c7b25b8223143828a0029abc115b",
+      "size": 1259,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1214,
-      "path": "rslib/src/scheduler/fsrs/retention.rs",
-      "blob_sha": "fac58455f8d209d8ace40ae11f6eaf1061f42309",
-      "size": 2786,
+      "path": "rslib/src/progress.rs",
+      "blob_sha": "ded5b126742e0f2912c41f0805bdd45ce930095b",
+      "size": 13582,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1215,
-      "path": "rslib/src/scheduler/fsrs/simulator.rs",
-      "blob_sha": "cdf35838c178d4811ac7ccb426074ffd3e650578",
-      "size": 18471,
+      "path": "rslib/src/revlog/mod.rs",
+      "blob_sha": "6902d42cceecdbffb6f7773dfcc1fecf7ca7c68e",
+      "size": 6075,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1216,
-      "path": "rslib/src/scheduler/fsrs/try_collect.rs",
-      "blob_sha": "fbd69d7662c58bfec2b5b813358418a187662fab",
-      "size": 948,
+      "path": "rslib/src/revlog/undo.rs",
+      "blob_sha": "faadc382e21a432e83bce30dc7abc19cb4b1298d",
+      "size": 1606,
       "repository_area": "rslib",
-      "cards_scope": "CARDS_RUNTIME",
-      "cards_category": "scheduler"
+      "cards_scope": "OUTSIDE_CARDS_RUNTIME",
+      "cards_category": null
     },
     {
       "index": 1217,
-      "path": "rslib/src/scheduler/mod.rs",
-      "blob_sha": "93aee3c9b8467f08a42ca7824117f09e60acca81",
-      "size": 4503,
+      "path": "rslib/src/scheduler/answering/current.rs",
+      "blob_sha": "91f0c33e6a35499d7f2e72bce08415f8ee642754",
+      "size": 5419,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1218,
-      "path": "rslib/src/scheduler/new.rs",
-      "blob_sha": "541d8d55ead5977cb4eddd19f40c34e74116daf0",
-      "size": 12381,
+      "path": "rslib/src/scheduler/answering/learning.rs",
+      "blob_sha": "3f2a682cccfebf8e3a0d94ca0d9a040cad8fb1a1",
+      "size": 3126,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1219,
-      "path": "rslib/src/scheduler/queue/builder/burying.rs",
-      "blob_sha": "2bd843a948c2fdb7065bff4cc7d5e504286c456a",
-      "size": 2721,
+      "path": "rslib/src/scheduler/answering/mod.rs",
+      "blob_sha": "2c6b0ae74c729c192a44d32c865c4ee9ae410cfb",
+      "size": 38740,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1220,
-      "path": "rslib/src/scheduler/queue/builder/gathering.rs",
-      "blob_sha": "293b50dc4fab87085af117bbf5a967831b11ee86",
-      "size": 6169,
+      "path": "rslib/src/scheduler/answering/preview.rs",
+      "blob_sha": "c1ead880ecf509b789d8314ad8521008d9120fc7",
+      "size": 4454,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1221,
-      "path": "rslib/src/scheduler/queue/builder/intersperser.rs",
-      "blob_sha": "c7434187c6b59a1d4cb19552c22d0f99af99b10b",
-      "size": 3391,
+      "path": "rslib/src/scheduler/answering/relearning.rs",
+      "blob_sha": "9e1c7e929a94629f019a09bc5beebe45e58ba7ba",
+      "size": 1844,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1222,
-      "path": "rslib/src/scheduler/queue/builder/mod.rs",
-      "blob_sha": "1f12450b1970cdaac6f93aba781f67f7bda891e8",
-      "size": 18708,
+      "path": "rslib/src/scheduler/answering/review.rs",
+      "blob_sha": "6dfb6fc8911896b8d0816d079812ac41ecfd39dd",
+      "size": 1333,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1223,
-      "path": "rslib/src/scheduler/queue/builder/sized_chain.rs",
-      "blob_sha": "9cb34da9eeaf33c8dde75d7084596bf5171fc662",
-      "size": 1890,
+      "path": "rslib/src/scheduler/answering/revlog.rs",
+      "blob_sha": "308a98145e836edc6f22054211bf20e5a604256b",
+      "size": 1624,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1224,
-      "path": "rslib/src/scheduler/queue/builder/sorting.rs",
-      "blob_sha": "969a5f45915d02551c8c02d73a7c3e721d7efa3e",
-      "size": 2542,
+      "path": "rslib/src/scheduler/bury_and_suspend.rs",
+      "blob_sha": "be304bbfb9d31683fded40cf870254b069d3a70c",
+      "size": 6990,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1225,
-      "path": "rslib/src/scheduler/queue/entry.rs",
-      "blob_sha": "1ca9de47899ad01b80c597ffefe245c88c8fd653",
-      "size": 2695,
+      "path": "rslib/src/scheduler/congrats.rs",
+      "blob_sha": "03bb53232f854b85b129c91078ff2a3030ae5fdc",
+      "size": 2240,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1226,
-      "path": "rslib/src/scheduler/queue/learning.rs",
-      "blob_sha": "169b65ae47e7643e5ce7ecda544760ec5860f82c",
-      "size": 6484,
+      "path": "rslib/src/scheduler/filtered/card.rs",
+      "blob_sha": "f6868748728f31fb94d8693cb73e727414783d26",
+      "size": 2660,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1227,
-      "path": "rslib/src/scheduler/queue/main.rs",
-      "blob_sha": "39129fe7ef5419473f58c7a8fc26c3a66405237d",
-      "size": 1630,
+      "path": "rslib/src/scheduler/filtered/custom_study.rs",
+      "blob_sha": "1874d0a8a1c5b908f9ef2a61f1fd797459f46e4b",
+      "size": 13599,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1228,
-      "path": "rslib/src/scheduler/queue/mod.rs",
-      "blob_sha": "6a8357142df04cc80e2b9a0a0e422402958b76ec",
-      "size": 9760,
+      "path": "rslib/src/scheduler/filtered/mod.rs",
+      "blob_sha": "8358b009738de3a752b44f37bfc05970e629d7f8",
+      "size": 8755,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1229,
-      "path": "rslib/src/scheduler/queue/undo.rs",
-      "blob_sha": "02046eebcff233e096bc92e353ce0786b7da49db",
-      "size": 9793,
+      "path": "rslib/src/scheduler/fsrs/error.rs",
+      "blob_sha": "aeb1fef4df3956eea5dc81d559acdd52ab63a98d",
+      "size": 985,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1230,
-      "path": "rslib/src/scheduler/reviews.rs",
-      "blob_sha": "1bf3e309ddeb006932a17dd8607b2df103d44197",
-      "size": 10674,
+      "path": "rslib/src/scheduler/fsrs/memory_state.rs",
+      "blob_sha": "2549ebedd46a9bbd1a979a419590849620e1f013",
+      "size": 29993,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1231,
-      "path": "rslib/src/scheduler/service/answering.rs",
-      "blob_sha": "778cf49a1b66d437a0d9e3d7749ae71fd21d47fd",
-      "size": 2788,
+      "path": "rslib/src/scheduler/fsrs/mod.rs",
+      "blob_sha": "dd6efc856f4aacf9d4811a904087d4f68e6de0fd",
+      "size": 260,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1232,
-      "path": "rslib/src/scheduler/service/mod.rs",
-      "blob_sha": "073706ce81982afb217547c5759b6d8706d92db3",
-      "size": 60466,
+      "path": "rslib/src/scheduler/fsrs/params.rs",
+      "blob_sha": "342e397358dee24b190f0a56a568403b25de1386",
+      "size": 32256,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1233,
-      "path": "rslib/src/scheduler/service/states/filtered.rs",
-      "blob_sha": "26cfb4ae06f78dcc11a5bc18293b8d1fcbe80679",
-      "size": 1482,
+      "path": "rslib/src/scheduler/fsrs/rescheduler.rs",
+      "blob_sha": "455337f28dd1d7d3868d5d50d447964c7675f4ac",
+      "size": 22923,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1234,
-      "path": "rslib/src/scheduler/service/states/learning.rs",
-      "blob_sha": "a52c674c829c06c69acc972c3a57e364dceb5ae3",
-      "size": 988,
+      "path": "rslib/src/scheduler/fsrs/retention.rs",
+      "blob_sha": "9f3628cf2f8a7020a9bb5d1eb3271e7e99523770",
+      "size": 2787,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1235,
-      "path": "rslib/src/scheduler/service/states/mod.rs",
-      "blob_sha": "ba03c1fa18c19997b7329531bf457a06e11e81fe",
-      "size": 2535,
+      "path": "rslib/src/scheduler/fsrs/simulator.rs",
+      "blob_sha": "63813e3fd635285e4052d2468897434f5ea831d6",
+      "size": 31628,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1236,
-      "path": "rslib/src/scheduler/service/states/new.rs",
-      "blob_sha": "9a814371add104dba44f2ed8d0fe04f670aa0dd6",
-      "size": 614,
+      "path": "rslib/src/scheduler/fsrs/try_collect.rs",
+      "blob_sha": "28cee7a1a5f0b4bb5f1e64ec25dd767307e4327c",
+      "size": 949,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1237,
-      "path": "rslib/src/scheduler/service/states/normal.rs",
-      "blob_sha": "4b932e389c0dcd05ac0bc5188b03270ba0c3669d",
-      "size": 2005,
+      "path": "rslib/src/scheduler/mod.rs",
+      "blob_sha": "bcdbf8a29c384032bd7aab263c6e62560a300571",
+      "size": 4504,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1238,
-      "path": "rslib/src/scheduler/service/states/preview.rs",
-      "blob_sha": "0220e36e0f74f963c9f0117662799260169543fc",
-      "size": 750,
+      "path": "rslib/src/scheduler/new.rs",
+      "blob_sha": "ffd92bbd3ace91480cfb1e7f91505c7db1c71278",
+      "size": 12382,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1239,
-      "path": "rslib/src/scheduler/service/states/relearning.rs",
-      "blob_sha": "f4633f8230a5a5142932f7e5df1b4d83c60b12e1",
-      "size": 810,
+      "path": "rslib/src/scheduler/queue/builder/burying.rs",
+      "blob_sha": "b68e3d701c9f87dcd4c253703ee9c00abb212dcc",
+      "size": 2722,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1240,
-      "path": "rslib/src/scheduler/service/states/rescheduling.rs",
-      "blob_sha": "2708f8ce9a6b96a0c86c0fd39bef60460b2c1024",
-      "size": 813,
+      "path": "rslib/src/scheduler/queue/builder/gathering.rs",
+      "blob_sha": "ca81977657fc23351cd23a670443df69a2afb1ba",
+      "size": 6170,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1241,
-      "path": "rslib/src/scheduler/service/states/review.rs",
-      "blob_sha": "f9c713aa7c819551f10b810b1b374554572db898",
-      "size": 1109,
+      "path": "rslib/src/scheduler/queue/builder/intersperser.rs",
+      "blob_sha": "dbd64dcfdc6aa90ea6b327ec22a3bd1ad004ee30",
+      "size": 3392,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1242,
-      "path": "rslib/src/scheduler/states/filtered.rs",
-      "blob_sha": "1fba3da9763eb7f394761531960f1f467b4d66f5",
-      "size": 1454,
+      "path": "rslib/src/scheduler/queue/builder/mod.rs",
+      "blob_sha": "cba1b8352eec62c7ab11dcb06f74b4eca9b0f679",
+      "size": 18709,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1243,
-      "path": "rslib/src/scheduler/states/fuzz.rs",
-      "blob_sha": "73f6eda8ea09938f41fcc64efc543bfbf851b88c",
-      "size": 7244,
+      "path": "rslib/src/scheduler/queue/builder/sized_chain.rs",
+      "blob_sha": "45e88699933638484205a06914691793d7dab854",
+      "size": 1891,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1244,
-      "path": "rslib/src/scheduler/states/interval_kind.rs",
-      "blob_sha": "5272f2367cb2d84a4528bde5b1e309ff8ca276c0",
-      "size": 1194,
+      "path": "rslib/src/scheduler/queue/builder/sorting.rs",
+      "blob_sha": "8408c9468b0b742d60867b741b600acdc58e0e42",
+      "size": 2543,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1245,
-      "path": "rslib/src/scheduler/states/learning.rs",
-      "blob_sha": "96cf91eac82b5ba72a673fbe182bbab5312e3141",
-      "size": 13531,
+      "path": "rslib/src/scheduler/queue/entry.rs",
+      "blob_sha": "08a398b7f667d099c916ea6982e57c1abac8f697",
+      "size": 2696,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1246,
-      "path": "rslib/src/scheduler/states/load_balancer.rs",
-      "blob_sha": "86969af3f4ea6a518b9990387e26706830b42ec0",
-      "size": 16382,
+      "path": "rslib/src/scheduler/queue/learning.rs",
+      "blob_sha": "72d23af60ed11293cb4d33a7a2b1308499dea7a8",
+      "size": 6485,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1247,
-      "path": "rslib/src/scheduler/states/mod.rs",
-      "blob_sha": "9a4aa7c3c120a83b0cfda5360ceb5fed84f020ca",
-      "size": 6697,
+      "path": "rslib/src/scheduler/queue/main.rs",
+      "blob_sha": "beaef1cec498c4977de41e58dfd36592f8a23070",
+      "size": 1631,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1248,
-      "path": "rslib/src/scheduler/states/new.rs",
-      "blob_sha": "2ac8a480e0411b6903a1664c68323a35eac76129",
-      "size": 717,
+      "path": "rslib/src/scheduler/queue/mod.rs",
+      "blob_sha": "ff3aa0c408b600e51afcb292c986998a803d99cc",
+      "size": 9761,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1249,
-      "path": "rslib/src/scheduler/states/normal.rs",
-      "blob_sha": "c41f7e9cb5d25ede957bcfd9daa706778b8c35fa",
-      "size": 3114,
+      "path": "rslib/src/scheduler/queue/undo.rs",
+      "blob_sha": "bb35290e09a39644e293280a5f7be2560f475800",
+      "size": 9794,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
     },
     {
       "index": 1250,
-      "path": "rslib/src/scheduler/states/preview_filter.rs",
-      "blob_sha": "93965cf25fbde8e3fd064c3aa4b606ec8dd17a1b",
-      "size": 1301,
+      "path": "rslib/src/scheduler/reviews.rs",
+      "blob_sha": "9d88c389b401d68428908cb479ae770d9c313565",
+      "size": 10675,
       "repository_area": "rslib",
       "cards_scope": "CARDS_RUNTIME",
       "cards_category": "scheduler"
